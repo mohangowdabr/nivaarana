@@ -1,0 +1,157 @@
+{
+  "sample_01_diabetes.txt": [
+    {
+      "name": "Metformin",
+      "strength": "500 mg",
+      "dose_per_intake": "1 tablet",
+      "frequency_per_day": 2,
+      "times": ["08:00", "20:00"],
+      "food_timing": "after_food",
+      "duration_days": 30,
+      "quantity_total": 60,
+      "confidence": 0.95
+    },
+    {
+      "name": "Glimepiride",
+      "strength": "1 mg",
+      "dose_per_intake": "1 tablet",
+      "frequency_per_day": 1,
+      "times": ["08:00"],
+      "food_timing": "before_food",
+      "duration_days": 30,
+      "quantity_total": 30,
+      "confidence": 0.95
+    }
+  ],
+  "sample_02_hypertension.txt": [
+    {
+      "name": "Amlodipine",
+      "strength": "5 mg",
+      "dose_per_intake": "1 tablet",
+      "frequency_per_day": 1,
+      "times": ["08:00"],
+      "food_timing": "any",
+      "duration_days": 30,
+      "quantity_total": 30,
+      "confidence": 0.95
+    },
+    {
+      "name": "Telmisartan",
+      "strength": "40 mg",
+      "dose_per_intake": "1 tablet",
+      "frequency_per_day": 1,
+      "times": ["08:00"],
+      "food_timing": "before_food",
+      "duration_days": 30,
+      "quantity_total": 30,
+      "confidence": 0.95
+    },
+    {
+      "name": "Atorvastatin",
+      "strength": "10 mg",
+      "dose_per_intake": "1 tablet",
+      "frequency_per_day": 1,
+      "times": ["21:00"],
+      "food_timing": "after_food",
+      "duration_days": 30,
+      "quantity_total": 30,
+      "confidence": 0.95
+    }
+  ],
+  "sample_03_gastric.txt": [
+    {
+      "name": "Pantoprazole",
+      "strength": "40 mg",
+      "dose_per_intake": "1 capsule",
+      "frequency_per_day": 1,
+      "times": ["07:30"],
+      "food_timing": "before_food",
+      "duration_days": 14,
+      "quantity_total": 14,
+      "confidence": 0.95
+    },
+    {
+      "name": "Sucralfate",
+      "strength": "10 ml",
+      "dose_per_intake": "10 ml",
+      "frequency_per_day": 3,
+      "times": ["08:00", "14:00", "20:00"],
+      "food_timing": "before_food",
+      "duration_days": 7,
+      "quantity_total": 21,
+      "confidence": 0.90
+    }
+  ],
+  "sample_04_antibiotic.txt": [
+    {
+      "name": "Amoxicillin",
+      "strength": "500 mg",
+      "dose_per_intake": "1 capsule",
+      "frequency_per_day": 3,
+      "times": ["08:00", "14:00", "20:00"],
+      "food_timing": "after_food",
+      "duration_days": 5,
+      "quantity_total": 15,
+      "confidence": 0.95
+    },
+    {
+      "name": "Paracetamol",
+      "strength": "650 mg",
+      "dose_per_intake": "1 tablet",
+      "frequency_per_day": 2,
+      "times": ["08:00", "20:00"],
+      "food_timing": "after_food",
+      "duration_days": 3,
+      "quantity_total": 6,
+      "confidence": 0.95
+    }
+  ],
+  "sample_05_thyroid_calcium.txt": [
+    {
+      "name": "Levothyroxine",
+      "strength": "50 mcg",
+      "dose_per_intake": "1 tablet",
+      "frequency_per_day": 1,
+      "times": ["06:30"],
+      "food_timing": "before_food",
+      "duration_days": 60,
+      "quantity_total": 60,
+      "confidence": 0.95
+    },
+    {
+      "name": "Calcium Carbonate",
+      "strength": "500 mg",
+      "dose_per_intake": "1 tablet",
+      "frequency_per_day": 1,
+      "times": ["13:30"],
+      "food_timing": "with_food",
+      "duration_days": 30,
+      "quantity_total": 30,
+      "confidence": 0.95
+    }
+  ],
+  "sample_06_smudged.txt": [
+    {
+      "name": "Aspirin",
+      "strength": "75 mg",
+      "dose_per_intake": "1 tablet",
+      "frequency_per_day": 1,
+      "times": ["08:00"],
+      "food_timing": "after_food",
+      "duration_days": 30,
+      "quantity_total": 30,
+      "confidence": 0.92
+    },
+    {
+      "name": "",
+      "strength": "",
+      "dose_per_intake": "",
+      "frequency_per_day": 0,
+      "times": [],
+      "food_timing": "any",
+      "duration_days": 0,
+      "quantity_total": 0,
+      "confidence": 0.20
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.db
+.DS_Store
+.env
+ai/.telegram_settings.json

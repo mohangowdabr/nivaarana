@@ -1,0 +1,21 @@
+version: 1.0
+runtime: python312
+build:
+  commands:
+    pre-build:
+      - echo "Installing Nivaaran backend + AI dependencies"
+      - pip install --no-cache-dir -r requirements.txt
+    build:
+      - echo "Checking frontend dist build"
+      - test -f frontend/dist/index.html || echo "Using prebuilt frontend/dist"
+run:
+  runtime-version: 3.12
+  command: python -u -m backend.server
+  network:
+    port: 8000
+    env: PORT
+  env:
+    - name: BACKEND_HOST
+      value: "0.0.0.0"
+    - name: BACKEND_PORT
+      value: "8000"
